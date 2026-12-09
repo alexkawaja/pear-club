@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-chapter="princeton">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Submit a Reflection · PEAR Club</title>
+  <meta name="description" content="Submit a reflection to PEAR Club as a PDF. Officers review every piece, and approved reflections are published on the site.">
+  <meta property="og:image" content="https://www.pearsociety.org/assets/img/logo-600.png">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem('pear-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-page="reflections">
+  <script src="assets/js/site.js"></script>
+
+  <main id="main">
+
+    <header class="page-head has-glow">
+      <canvas class="starfield" data-seed="submit" aria-hidden="true"></canvas>
+      <div class="wrap page-head-inner">
+        <div class="page-head-text">
+          <p class="eyebrow"><a href="reflections.html">Reflections</a> <span aria-hidden="true">/</span> Submit</p>
+          <h1>Submit a reflection</h1>
+          <p class="lede">Write your piece wherever you like, save it as a PDF, and upload it here. Officers read every submission, and approved pieces are published under your name.</p>
+        </div>
+        <div class="page-sigil" data-sigil="submit a reflection"></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap submit-layout">
+        <form class="form reflection-form" data-reflection-form novalidate>
+          <div class="field-row">
+            <label class="field" for="reflection-author"><span class="field-label">Your name, as it should appear</span>
+              <input id="reflection-author" name="author" type="text" autocomplete="name" required maxlength="120"></label>
+            <label class="field" for="reflection-email"><span class="field-label">Email <span class="field-hint">(private)</span></span>
+              <input id="reflection-email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          </div>
+          <div class="field-row">
+            <label class="field" for="reflection-category"><span class="field-label">Category</span>
+              <select id="reflection-category" name="category" required><option value="">Loading categories…</option></select></label>
+            <label class="field" for="reflection-title"><span class="field-label">Title</span>
+              <input id="reflection-title" name="title" type="text" required maxlength="200"></label>
+          </div>
+          <label class="field" for="reflection-summary">
+            <span class="field-label">Short description <span class="field-hint">(optional, shown above your piece)</span></span>
+            <textarea id="reflection-summary" name="summary" rows="3" maxlength="400" class="short"></textarea>
+          </label>
+          <div class="field">
+            <span class="field-label">Your reflection <span class="field-hint">(PDF, up to 10 MB)</span></span>
+            <label class="upload" for="reflection-file">
+              <input id="reflection-file" name="file" type="file" accept="application/pdf,.pdf" required>
+              <span class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M5 15v3.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="upload-text"><strong>Choose a PDF</strong> or drag it here</span>
+              <span class="upload-file mono" data-file-name>No file chosen</span>
+            </label>
+          </div>
+          <div class="hp" aria-hidden="true"><label for="reflection-website">Leave this empty</label>
+            <input id="reflection-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <label class="check" for="reflection-agree">
+            <input id="reflection-agree" name="agree" type="checkbox">
+            <span>I wrote this, and I’m happy for it to be published on the PEAR Club website with my name if it’s approved.</span>
+          </label>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Submit for review</button>
+          </div>
+          <p class="fine">Your email goes only to the officers, so they can reach you about your piece. It’s never published.</p>
+        </form>
+
+        <div class="submit-done" data-reflection-done hidden></div>
+
+        <aside class="submit-notes">
+          <p class="label">How it works</p>
+          <ol class="steps">
+            <li><strong>You upload a PDF.</strong> It goes to the club’s officers by email.</li>
+            <li><strong>An officer reads it.</strong> They may get in touch about small edits.</li>
+            <li><strong>It’s published.</strong> Once approved, it appears in its category automatically.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="assets/js/markdown.js" defer></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+</body>
+</html>

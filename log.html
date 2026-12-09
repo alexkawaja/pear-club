@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-chapter="princeton">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meeting Log · PEAR Club</title>
+  <meta name="description" content="A running, dated record of PEAR Club meetings: what we discussed, what members said, and what we concluded.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meeting Log · PEAR Club">
+  <meta property="og:description" content="A running, dated record of PEAR Club meetings at Princeton.">
+  <meta property="og:image" content="https://www.pearsociety.org/assets/img/logo-600.png">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem('pear-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-page="log">
+  <script src="assets/js/site.js"></script>
+
+  <main id="main">
+
+    <header class="page-head has-glow">
+      <canvas class="starfield" data-seed="log" aria-hidden="true"></canvas>
+      <div class="wrap page-head-inner">
+        <div class="page-head-text">
+          <p class="eyebrow">Meeting log</p>
+          <h1>What we talked about</h1>
+          <p class="lede">After each meeting, a designated member writes a one-paragraph summary: what we discussed, the ideas and quotes that stood out, and any conclusions we reached together. Newest entries come first. Read in order, the log shows how the group’s thinking changes over time.</p>
+        </div>
+        <div class="page-sigil" data-sigil="meeting log"></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap section-inner">
+        <div class="log-tools">
+          <label class="search" for="log-search">
+            <span class="visually-hidden">Search the meeting log</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+            <input id="log-search" type="search" placeholder="Search the log" autocomplete="off">
+          </label>
+          <p class="label" data-log-status aria-live="polite"></p>
+        </div>
+        <div class="log" data-log></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="assets/js/markdown.js" defer></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/log.js" defer></script>
+</body>
+</html>

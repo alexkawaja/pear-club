@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-chapter="princeton">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Share an Encounter · PEAR Club</title>
+  <meta name="description" content="Share a video of something you couldn’t explain. Officers review every video before it is published.">
+  <meta property="og:image" content="https://www.pearsociety.org/assets/img/logo-600.png">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem('pear-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-page="encounters">
+  <script src="assets/js/site.js"></script>
+
+  <main id="main">
+
+    <header class="page-head has-glow">
+      <canvas class="starfield" data-seed="share-encounter" aria-hidden="true"></canvas>
+      <div class="wrap page-head-inner">
+        <div class="page-head-text">
+          <p class="eyebrow"><a href="encounters.html">Anomalous Encounters</a> <span aria-hidden="true">/</span> Share</p>
+          <h1>Share an encounter</h1>
+          <p class="lede">Upload your video and tell us what happened, where, and when. You don’t have to give your name.</p>
+        </div>
+        <div class="page-sigil" data-sigil="share an encounter"></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap submit-layout">
+        <form class="form" data-encounter-form novalidate>
+          <label class="field" for="encounter-name"><span class="field-label">Your name <span class="field-hint">(optional, shown with your video)</span></span>
+            <input id="encounter-name" name="name" type="text" autocomplete="name" maxlength="120"></label>
+          <label class="field" for="encounter-description"><span class="field-label">Brief description</span>
+            <textarea id="encounter-description" name="description" rows="4" maxlength="1000" class="short" required></textarea></label>
+          <label class="field" for="encounter-location"><span class="field-label">Location <span class="field-hint">(a town or area is enough)</span></span>
+            <input id="encounter-location" name="location" type="text" maxlength="200" required></label>
+          <div class="field-row">
+            <label class="field" for="encounter-date"><span class="field-label">Date</span>
+              <input id="encounter-date" name="date" type="date" required></label>
+            <label class="field" for="encounter-time"><span class="field-label">Time <span class="field-hint">(your best guess is fine)</span></span>
+              <input id="encounter-time" name="time" type="time" required></label>
+          </div>
+          <div class="field">
+            <span class="field-label">Video <span class="field-hint">(MP4, MOV, or WebM, up to 200 MB)</span></span>
+            <label class="upload" for="encounter-file">
+              <input id="encounter-file" name="file" type="file" accept="video/*,.mp4,.mov,.m4v,.webm,.avi,.mkv,.3gp" required>
+              <span class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M5 15v3.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="upload-text"><strong>Choose a video</strong> or drag it here</span>
+              <span class="upload-file mono" data-file-name>No file chosen</span>
+            </label>
+          </div>
+          <div class="hp" aria-hidden="true"><label for="encounter-website">Leave this empty</label>
+            <input id="encounter-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <label class="check" for="encounter-agree">
+            <input id="encounter-agree" name="agree" type="checkbox">
+            <span>I recorded this or have permission to share it, and I’m happy for it to be published on the PEAR Club website, with the details above, if it’s approved.</span>
+          </label>
+          <div class="progress" data-progress hidden>
+            <progress max="100" value="0" aria-label="Upload progress"></progress>
+            <p class="fine" data-progress-text></p>
+          </div>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Send for review</button>
+          </div>
+          <p class="fine">Phone videos often store the exact place they were filmed inside the file. The officers will receive the original, so turn off location when you export it if you’d rather not share that.</p>
+        </form>
+
+        <div class="submit-done" data-encounter-done hidden></div>
+
+        <aside class="submit-notes">
+          <p class="label">How it works</p>
+          <ol class="steps">
+            <li><strong>You upload a video.</strong> Large videos can take a few minutes. Keep the page open until it finishes.</li>
+            <li><strong>An officer watches it.</strong> It stays private until then.</li>
+            <li><strong>It’s published.</strong> Once approved, it appears on the Encounters page automatically.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="assets/js/markdown.js" defer></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/encounters.js" defer></script>
+</body>
+</html>

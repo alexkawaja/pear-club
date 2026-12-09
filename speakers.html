@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-chapter="princeton">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Speakers · PEAR Club</title>
+  <meta name="description" content="Upcoming and past talks at PEAR Club, Princeton's student organization for the study of consciousness and anomalous experience. Talks are hybrid or in person at Princeton; register to attend.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Speakers · PEAR Club">
+  <meta property="og:description" content="Researchers and writers on consciousness, psi, altered states, and UAP, speaking at Princeton. Register to attend online.">
+  <meta property="og:image" content="https://www.pearsociety.org/assets/img/logo-600.png">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem('pear-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-page="speakers">
+  <script src="assets/js/site.js"></script>
+
+  <main id="main">
+
+    <header class="page-head has-glow">
+      <canvas class="starfield" data-seed="speakers" aria-hidden="true"></canvas>
+      <div class="wrap page-head-inner">
+        <div class="page-head-text">
+          <p class="eyebrow">Speakers</p>
+          <h1>Talks and speakers</h1>
+          <p class="lede">PEAR Club brings researchers, scientists, and writers to present their work and take hard questions. Most talks are hybrid: members meet in a Princeton classroom and anyone can join on Zoom. Some are in-person events on campus. Register for a talk and we’ll email you the details.</p>
+          <div class="actions">
+            <button class="btn btn-primary" type="button" data-register>Register for a talk</button>
+            <a class="btn btn-ghost" data-setting="youtube" href="#" hidden>Watch past talks on YouTube ↗</a>
+          </div>
+        </div>
+        <div class="page-sigil" data-sigil="speakers"></div>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="upcoming-title">
+      <div class="wrap section-inner">
+        <div class="section-bar">
+          <h2 id="upcoming-title">Upcoming</h2>
+          <p class="label" data-count="upcoming"></p>
+        </div>
+        <div class="talks" data-upcoming></div>
+      </div>
+    </section>
+
+
+    <section class="section" aria-labelledby="past-title">
+      <div class="wrap section-inner">
+        <div class="section-bar">
+          <h2 id="past-title">Past talks and recordings</h2>
+          <p class="label" data-count="past"></p>
+        </div>
+        <div data-past></div>
+      </div>
+    </section>
+
+    <section class="section" id="speak">
+      <div class="wrap">
+        <div class="invite">
+          <div class="invite-text">
+            <p class="eyebrow">For researchers, authors, and press</p>
+            <h2>Speak at PEAR Club</h2>
+            <p>We host talks at Princeton and post the full recordings to YouTube. If you’d like to present your work, or you’re a journalist or podcaster covering the club, write to the officers.</p>
+          </div>
+          <ul class="contacts" data-contacts></ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="assets/js/markdown.js" defer></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/speakers.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Netlify settings for the PEAR Club site.
+# There is no build step: Netlify publishes this folder exactly as it is.
+[build]
+  publish = "."
+  command = ""

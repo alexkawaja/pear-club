@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <style>
+    body { margin: 0; background: #f4f2f6; color: #1b1624; font: 17px/1.65 Georgia, "Times New Roman", serif; }
+    main { max-width: 700px; margin: 0 auto; padding: 32px 20px 64px; }
+    .label { font: 600 12px/1.4 Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #b34400; }
+    h1 { font-size: 32px; line-height: 1.15; margin: 8px 0 6px; }
+    .meta { font: 14px/1.5 Arial, sans-serif; color: #4c4556; margin: 0 0 20px; }
+    .status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: #ebe8f0; font: 600 12px Arial, sans-serif; }
+    .status.Approved { background: #dff3e4; color: #1d6b34; }
+    .status.Rejected { background: #f6e1e1; color: #8a1f1f; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    button { font: 600 14px Arial, sans-serif; padding: 12px 22px; border-radius: 999px; border: 1px solid #1b1624; background: #fff; cursor: pointer; }
+    button.approve { background: #b34400; border-color: #b34400; color: #fff; }
+    button:disabled { opacity: .5; cursor: progress; }
+    .note { font: 14px/1.5 Arial, sans-serif; color: #4c4556; }
+    .summary { white-space: pre-wrap; background: #fff; border: 1px solid #ddd8e3; border-radius: 12px; padding: 20px 24px; }
+    .pdf { display: inline-block; margin: 0 0 20px; font: 600 14px Arial, sans-serif; color: #b34400; }
+  </style>
+</head>
+<body>
+  <main>
+    <? if (!item) { ?>
+      <p class="label">PEAR Club</p>
+      <h1>This review link isn't valid</h1>
+      <p class="note">It may have been copied incompletely. Open the link from the original email, or find the submission in the club spreadsheet.</p>
+    <? } else { ?>
+      <div id="review" data-id="<?= item.id ?>" data-token="<?= item.token ?>">
+        <p class="label"><?= item.heading ?></p>
+        <h1><?= item.title ?></h1>
+        <p class="meta"><?= item.byline ?> · Status: <span id="status" class="status <?= item.status ?>"><?= item.status ?></span></p>
+        <div class="actions">
+          <button class="approve" data-decision="approve">Approve and publish</button>
+          <button data-decision="reject">Reject</button>
+        </div>
+        <p class="note" id="message">Approved submissions appear on the website within a couple of minutes. You can reject a published one later to take it down.</p>
+        <a class="pdf" href="<?= item.fileUrl ?>" target="_blank" rel="noopener"><?= item.fileLabel ?> ↗</a>
+        <? if (item.summary) { ?><div class="summary"><?= item.summary ?></div><? } ?>
+      </div>
+      <script>
+        const box = document.getElementById('review');
+        const buttons = Array.from(document.querySelectorAll('button[data-decision]'));
+        const message = document.getElementById('message');
+        const status = document.getElementById('status');
+        buttons.forEach((b) => b.addEventListener('click', () => {
+          buttons.forEach((x) => { x.disabled = true; });
+          message.textContent = 'Saving...';
+          google.script.run
+            .withSuccessHandler((res) => {
+              buttons.forEach((x) => { x.disabled = false; });
+              if (!res || !res.ok) { message.textContent = (res && res.error) || 'That did not work. Try again.'; return; }
+              status.textContent = res.status;
+              status.className = 'status ' + res.status;
+              message.textContent = res.status === 'Approved'
+                ? 'Published. It will appear on the website within a couple of minutes.'
+                : 'Rejected. It will not appear on the website.';
+            })
+            .withFailureHandler(() => {
+              buttons.forEach((x) => { x.disabled = false; });
+              message.textContent = 'That did not work. Check your connection and try again.';
+            })
+            .decide(box.dataset.id, box.dataset.token, b.dataset.decision);
+        }));
+      </script>
+    <? } ?>
+  </main>
+</body>
+</html>
