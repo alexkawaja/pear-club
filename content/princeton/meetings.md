@@ -21,6 +21,20 @@ One paragraph summary goes here.
 > "A line someone said that stuck with the group." (a member)
 -->
 
+## Mark Gober: Consciousness, the Limits of Materialism, and the Nature of Reality
+date: 2026-12-08
+label: Speaker Event 06
+
+For our sixth speaker event, we welcomed Mark Gober, Princeton alumnus, award-winning author, and board member of the Institute of Noetic Sciences (IONS), for an in-person discussion exploring consciousness, the assumptions underlying modern science, and the fundamental nature of reality.
+
+Gober began by sharing his journey from a career in investment banking and consulting to writing eight books investigating the nature of reality. He challenged the conventional assumption that the brain produces consciousness, exploring the possibility that the brain instead acts as a filter through which we experience a broader reality. Drawing on research into near-death experiences, telepathy, remote viewing, reincarnation, and Princeton's original PEAR Lab, he presented evidence that he believes challenges traditional materialist explanations of consciousness.
+
+The conversation then turned to the implications of consciousness being fundamental to reality. Gober shared insights from his personal psychedelic experiences, questioned foundational assumptions in modern cosmology, and explored whether our apparent separation from one another might be an illusion. He also discussed accounts of life reviews during near-death experiences, suggesting that the Golden Rule may reflect something deeper about the structure of reality and the importance of how we treat others.
+
+We concluded with an audience Q&A exploring artificial intelligence and consciousness, the relationship between science and theology, unconventional cosmological theories, and the challenges of scientifically testing anomalous phenomena. Students also asked how these ideas might change our understanding of success, happiness, and purpose. Throughout the discussion, Gober emphasized the importance of questioning deeply held assumptions and pursuing a life grounded in meaning rather than achievement alone.
+
+[Watch the full talk on YouTube](https://www.youtube.com/watch?v=sz7UZbcQzNA)
+
 ## Jeff Dunne: Princeton's PEAR Lab, Mind–Matter Research, and the Nature of Reality
 date: 2026-11-19
 label: Speaker Event 05

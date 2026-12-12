@@ -87,5 +87,6 @@ date: 2026-12-08
 time: 8:00 PM ET
 format: In person
 location: East Pyne 010
+recording: https://www.youtube.com/watch?v=sz7UZbcQzNA
 
 Mark Gober is a Princeton alumnus, award-winning author, and board member of the Institute of Noetic Sciences. His first book, An End to Upside Down Thinking, won the 2019 Independent Publisher Book Award for science, and he has since written seven more books challenging conventional understandings of consciousness, science, and reality. Drawing on research into near-death experiences, telepathy, and other unexplained phenomena, Gober argues that the brain may not produce consciousness at all, and that consciousness itself could be fundamental to reality. His work explores what these possibilities mean for our understanding of life, death, and human existence.
