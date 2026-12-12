@@ -1,6 +1,6 @@
-# PEAR Club website
+# PEAR Society website
 
-The website for PEAR Club (Princeton Exploration of Anomalous Reality), a student organization at Princeton.
+The website for PEAR Society (Princeton Exploration of Anomalous Reality), a student organization at Princeton.
 
 It's a static site with no build step: plain HTML, CSS, and JavaScript, with changing content in simple Markdown files under `content/`. Two forms (talk registration and reflection submission) talk to a small, free Google Apps Script backend that emails the officers. Any static host works.
 

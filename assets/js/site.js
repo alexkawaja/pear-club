@@ -1,5 +1,5 @@
 /*
-  PEAR Club: shared layout and helpers.
+  PEAR Society: shared layout and helpers.
 
   Loaded (without defer) at the top of <body> on every page so the header
   appears with the first paint. Also renders the footer, the theme toggle,
@@ -146,9 +146,9 @@
     '<a class="skip-link" href="#main">Skip to content</a>' +
     '<header class="site-header">' +
       '<div class="wrap header-inner">' +
-        '<a class="brand" href="index.html" aria-label="PEAR Club home">' +
+        '<a class="brand" href="index.html" aria-label="PEAR Society home">' +
           '<img src="assets/img/logo-mark.webp" width="80" height="80" alt="">' +
-          '<span class="brand-text"><span class="brand-name">PEAR Club</span><span class="brand-sub">Princeton</span></span>' +
+          '<span class="brand-text"><span class="brand-name">PEAR Society</span><span class="brand-sub">Princeton</span></span>' +
         '</a>' +
         '<nav class="nav" aria-label="Main">' + navLinks + '</nav>' +
         '<button class="theme-toggle" type="button" data-theme-toggle>' +
@@ -308,7 +308,7 @@
       '<div class="wrap footer-grid">' +
         '<div class="footer-brand">' +
           '<img src="assets/img/logo-mark.webp" width="80" height="80" alt="">' +
-          '<div><p class="footer-name">PEAR Club</p><p class="footer-tag">Princeton Exploration of Anomalous Reality</p></div>' +
+          '<div><p class="footer-name">PEAR Society</p><p class="footer-tag">Princeton Exploration of Anomalous Reality</p></div>' +
         '</div>' +
         '<nav class="footer-col" aria-label="Footer">' +
           '<p class="label">Pages</p>' +
@@ -321,9 +321,9 @@
         '</div>' +
       '</div>' +
       '<div class="wrap footer-fine">' +
-        '<p>PEAR Club is an officially recognized student organization at ' + esc(settings.university || 'Princeton University') +
+        '<p>PEAR Society is an officially recognized student organization at ' + esc(settings.university || 'Princeton University') +
         '. Views expressed by speakers and members are their own. Named for and inspired by the Princeton Engineering Anomalies Research laboratory (1979\u20132007).</p>' +
-        '<p class="mono">\u00a9 ' + since + year + ' PEAR Club</p>' +
+        '<p class="mono">\u00a9 ' + since + year + ' PEAR Society</p>' +
       '</div>';
   }
 

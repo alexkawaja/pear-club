@@ -1,5 +1,5 @@
 /*
-  PEAR Club: a small, safe Markdown renderer.
+  PEAR Society: a small, safe Markdown renderer.
 
   Supports what members actually write: paragraphs, line breaks, *italics*,
   **bold**, [links](https://\u2026), bare URLs, > quotes, - lists, 1. lists,

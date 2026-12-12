@@ -1,5 +1,5 @@
 /*
-  PEAR Club: content loader.
+  PEAR Society: content loader.
 
   This is the only file that knows where content lives. Every page asks for
   data through PEAR.content (settings, officers, speakers, meetings,

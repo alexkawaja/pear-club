@@ -1,4 +1,4 @@
-/* PEAR Club: meeting log. Newest first, grouped by semester, with a text filter. */
+/* PEAR Society: meeting log. Newest first, grouped by semester, with a text filter. */
 (function () {
   'use strict';
   const { esc, fmt, plural, showError } = PEAR.ui;

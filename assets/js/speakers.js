@@ -1,4 +1,4 @@
-/* PEAR Club: speakers page. Sorts speakers.md into upcoming and past talks. */
+/* PEAR Society: speakers page. Sorts speakers.md into upcoming and past talks. */
 (function () {
   'use strict';
   const { esc, fmt, monogram, plural, showError } = PEAR.ui;

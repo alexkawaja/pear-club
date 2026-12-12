@@ -1,4 +1,4 @@
-# How to update the PEAR Club website
+# How to update the PEAR Society website
 
 Most of what changes during the year lives in `content/princeton/`.
 You never need to open the HTML, CSS, or JavaScript files.
@@ -79,7 +79,7 @@ Add the YouTube link to the speaker's block in `speakers.md`:
 recording: https://www.youtube.com/watch?v=…
 ```
 
-The Past talks section always links to the full channel, [@PearClubOfficial](https://www.youtube.com/@PearClubOfficial), as well.
+The Past talks section always links to the full channel, [@PEARSocietyOfficial](https://www.youtube.com/@PEARSocietyOfficial), as well.
 
 ### Post a meeting summary
 

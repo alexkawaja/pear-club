@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PEAR Club: site stylesheet
+   PEAR Society: site stylesheet
 
    Two palettes, both built from the club emblem:
      Night   (default)       near-black violet ground, ember orange, vellum text
@@ -442,8 +442,8 @@ h3 { font-family: var(--font-body); font-weight: 600; font-size: 1.3rem; line-he
   inset: 10%;
   width: 80%;
   height: 80%;
-  border-radius: 50%;
-  box-shadow: 0 0 0 1px var(--line), 0 0 90px -12px var(--glow-ember), 0 50px 140px -40px var(--glow-aurora);
+  object-fit: contain;
+  filter: drop-shadow(0 0 40px var(--glow-ember)) drop-shadow(0 30px 60px var(--glow-aurora));
 }
 .dial { position: absolute; inset: 0; border-radius: 50%; }
 .dial span { position: absolute; border-radius: 50%; }

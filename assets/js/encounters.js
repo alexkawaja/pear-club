@@ -1,5 +1,5 @@
 /*
-  PEAR Club: Anomalous Encounters.
+  PEAR Society: Anomalous Encounters.
   encounters.html        -> published videos
   submit-encounter.html  -> upload form
 

@@ -1,4 +1,4 @@
-"""Packs the PEAR Club site into one page for sharing as a private Claude preview.
+"""Packs the PEAR Society site into one page for sharing as a private Claude preview.
 
     python3 tools/artifact-preview/build.py <output-folder>
 
@@ -50,8 +50,8 @@ order = ['markdown', 'content', 'forms']
 scripts = order + [s for s in scripts if s not in order] + ['preview-router']
 
 page = '\n'.join([
-    '<title>PEAR Club</title>',
-    '<meta name="description" content="Preview of the PEAR Club website.">',
+    '<title>PEAR Society</title>',
+    '<meta name="description" content="Preview of the PEAR Society website.">',
     '<link rel="preconnect" href="https://fonts.googleapis.com">',
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
     fonts,

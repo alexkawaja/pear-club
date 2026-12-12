@@ -1,5 +1,5 @@
 /*
-  PEAR Club: "Try the experiment" on the History page.
+  PEAR Society: "Try the experiment" on the History page.
 
   A plain-language version of PEAR's random event generator: the browser
   flips 200,000 digital coins (crypto.getRandomValues) while the visitor

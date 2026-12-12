@@ -62,6 +62,7 @@ Donald Hoffman is an MIT-trained cognitive scientist and professor emeritus at U
 date: 2026-11-05
 time: 8:00 PM ET
 format: Hybrid
+talk: UFO Materials, Brain Research & the Search for Non-Human Intelligence
 recording: https://www.youtube.com/watch?v=-vWn4GRzObk
 
 Garry Nolan is a professor of pathology at Stanford University School of Medicine, with over 350 scientific publications and 50 U.S. patents. Beyond his work in immunology and cancer research, he has investigated unusual brain scans from military and intelligence personnel reporting anomalous experiences, as well as materials alleged to originate from UFO/UAP encounters. His investigations explore whether these phenomena could reveal something about intelligence, technology, and reality that modern science has yet to explain.
@@ -70,6 +71,7 @@ Garry Nolan is a professor of pathology at Stanford University School of Medicin
 date: 2026-11-12
 time: 8:00 PM ET
 format: Hybrid
+talk: The Science of Magic, Psychic Phenomena & the Mind–Matter Connection
 recording: https://www.youtube.com/watch?v=IRbcp6eZxw8
 
 Dean Radin is Chief Scientist at the Institute of Noetic Sciences and has previously held research positions at Bell Labs, Princeton University, and SRI International. At SRI, he participated in the U.S. government's classified Stargate program, which investigated whether people could use psychic abilities to gather intelligence about distant locations. His research continues to explore telepathy, precognition, and whether human consciousness can influence physical reality.
@@ -78,6 +80,7 @@ Dean Radin is Chief Scientist at the Institute of Noetic Sciences and has previo
 date: 2026-11-19
 time: 8:00 PM ET
 format: In person
+talk: Princeton's PEAR Lab, Mind–Matter Research & the Nature of Reality
 recording: https://www.youtube.com/watch?v=CpRAV8y7oIw
 
 Jeff Dunne is president of the International Consciousness Research Laboratories (ICRL) and a researcher and systems engineer at Johns Hopkins University. He is the son of Brenda Dunne, who ran Princeton's PEAR Lab alongside Robert Jahn, and now carries forward its exploration of whether human intention can influence random physical systems and whether people can perceive information beyond their ordinary senses. His work also examines the possibility that consciousness plays a fundamental role in shaping reality itself.
@@ -87,6 +90,14 @@ date: 2026-12-08
 time: 8:00 PM ET
 format: In person
 location: East Pyne 010
+talk: Consciousness, the Limits of Materialism & the Nature of Reality
 recording: https://www.youtube.com/watch?v=sz7UZbcQzNA
 
 Mark Gober is a Princeton alumnus, award-winning author, and board member of the Institute of Noetic Sciences. His first book, An End to Upside Down Thinking, won the 2019 Independent Publisher Book Award for science, and he has since written seven more books challenging conventional understandings of consciousness, science, and reality. Drawing on research into near-death experiences, telepathy, and other unexplained phenomena, Gober argues that the brain may not produce consciousness at all, and that consciousness itself could be fundamental to reality. His work explores what these possibilities mean for our understanding of life, death, and human existence.
+
+## Rick Strassman
+date: 2027-04-08
+time: 8:00 PM ET
+format: In person
+
+Dr. Rick Strassman is a pioneering psychedelic researcher, psychiatrist, and author of the bestselling book DMT: The Spirit Molecule. Between 1990 and 1995, he led the first federally approved human psychedelic research in the United States in over two decades, administering approximately 400 doses of DMT to 60 volunteers at the University of New Mexico. His research documented extraordinary experiences, including encounters with seemingly intelligent beings, journeys into apparent alternate realities, and profound mystical states. Strassman explores whether DMT, a psychedelic compound naturally found in the human body, may play a role in near-death experiences and spiritual phenomena. His work challenges conventional understandings of consciousness and examines whether psychedelic experiences are generated entirely by the brain or could reveal aspects of reality beyond our ordinary perception.

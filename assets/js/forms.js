@@ -1,5 +1,5 @@
 /*
-  PEAR Club: forms.
+  PEAR Society: forms.
 
   Register to attend: any element with data-register opens a short form
   (name, email, talk). data-register="<speaker-slug>" preselects that talk.

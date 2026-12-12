@@ -17,7 +17,7 @@ founded: 2026
 contact email: cvaksman@princeton.edu
 
 mailing list:
-youtube: https://www.youtube.com/@PearClubOfficial
-instagram: https://www.instagram.com/pearclub.official/
+youtube: https://www.youtube.com/@PEARSocietyOfficial
+instagram: https://www.instagram.com/pearsociety.official/
 
 backend: https://script.google.com/macros/s/AKfycbwsCvOT_dEoEPh52nFJmWplUswDHN-te897acw7vZqFOCwIoW3HgMNjmuZUvPXZ_Y4KZw/exec

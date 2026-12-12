@@ -1,4 +1,4 @@
-/* PEAR Club: home page. Fills the next-talk bar, the upcoming talks list, and the officers. */
+/* PEAR Society: home page. Fills the next-talk bar, the upcoming talks list, and the officers. */
 (function () {
   'use strict';
   const { esc, fmt, monogram, showError } = PEAR.ui;

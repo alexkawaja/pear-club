@@ -13,12 +13,12 @@
   const NAV_FOR = { submit: 'reflections' };
   const TOPICAL = { reflections: true, submit: true };
   const TITLES = {
-    home: 'PEAR Club',
-    speakers: 'Speakers \u00b7 PEAR Club',
-    log: 'Meeting Log \u00b7 PEAR Club',
-    reflections: 'Reflections \u00b7 PEAR Club',
-    submit: 'Submit a Reflection \u00b7 PEAR Club',
-    history: 'History \u00b7 PEAR Club',
+    home: 'PEAR Society',
+    speakers: 'Speakers \u00b7 PEAR Society',
+    log: 'Meeting Log \u00b7 PEAR Society',
+    reflections: 'Reflections \u00b7 PEAR Society',
+    submit: 'Submit a Reflection \u00b7 PEAR Society',
+    history: 'History \u00b7 PEAR Society',
   };
   let current = '';
 

@@ -1,5 +1,5 @@
 /*
-  PEAR Club: reflections.
+  PEAR Society: reflections.
   reflections.html             -> all categories
   reflections.html?topic=love  -> every published piece in one category
 */
@@ -106,7 +106,7 @@
   }
 
   function renderTopic(category, categories, pieces, settings) {
-    document.title = category.name + ' \u00b7 Reflections \u00b7 PEAR Club';
+    document.title = category.name + ' \u00b7 Reflections \u00b7 PEAR Society';
     const list = pieces[categories.indexOf(category)];
 
     head.innerHTML =
