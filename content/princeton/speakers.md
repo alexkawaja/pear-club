@@ -95,6 +95,15 @@ recording: https://www.youtube.com/watch?v=sz7UZbcQzNA
 
 Mark Gober is a Princeton alumnus, award-winning author, and board member of the Institute of Noetic Sciences. His first book, An End to Upside Down Thinking, won the 2019 Independent Publisher Book Award for science, and he has since written seven more books challenging conventional understandings of consciousness, science, and reality. Drawing on research into near-death experiences, telepathy, and other unexplained phenomena, Gober argues that the brain may not produce consciousness at all, and that consciousness itself could be fundamental to reality. His work explores what these possibilities mean for our understanding of life, death, and human existence.
 
+## Dennis McKenna
+date: 2027-02-11
+time: 8:00 PM ET
+format: In person
+
+Dennis McKenna is a pioneering ethnopharmacologist, author, and one of the leading voices in psychedelic research. With over four decades of experience studying psychoactive plants, particularly ayahuasca and psilocybin, he is a co-founder of the Heffter Research Institute and founder of the McKenna Academy of Natural Philosophy. Alongside his late brother, legendary psychedelic thinker Terence McKenna, he helped bring attention to the profound questions psychedelics raise about consciousness and human existence.
+
+Drawing on decades of scientific research, Amazonian fieldwork, and personal experiences, McKenna explores whether psychedelics merely alter our perception of reality or reveal aspects of consciousness that ordinarily remain hidden. His work challenges conventional assumptions about the mind, examines the therapeutic potential of psychedelics, and asks what these extraordinary experiences might tell us about the nature of reality itself.
+
 ## Rick Strassman
 date: 2027-04-08
 time: 8:00 PM ET
