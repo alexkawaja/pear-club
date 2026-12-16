@@ -36,7 +36,3 @@ That is why I started Princeton Exploration of Anomalous Reality (PEAR). My goal
 ## Jack Hume
 role: Vice President
 email: jh5964@princeton.edu
-
-## Will Norton
-role: Treasurer
-email: wn7883@princeton.edu
