@@ -104,6 +104,15 @@ Dennis McKenna is a pioneering ethnopharmacologist, author, and one of the leadi
 
 Drawing on decades of scientific research, Amazonian fieldwork, and personal experiences, McKenna explores whether psychedelics merely alter our perception of reality or reveal aspects of consciousness that ordinarily remain hidden. His work challenges conventional assumptions about the mind, examines the therapeutic potential of psychedelics, and asks what these extraordinary experiences might tell us about the nature of reality itself.
 
+## John Cerbone
+date: 2027-02-18
+time: 8:00 PM ET
+format: In person
+
+John Cerbone is an internationally recognized hypnotist, author, and instructor who has hypnotized over 375,000 people throughout his more than 35-year career. Known as “The Trance-Master,” he developed the Speed Trance method, a technique designed to induce hypnotic states within seconds. He has authored several books on hypnosis and trained professional hypnotists around the world.
+
+Drawing on decades of experience, Cerbone explores the extraordinary capabilities of the human mind, how easily our perception of reality can be altered, and how much control we have over our thoughts, beliefs, and behaviors. Through a combination of discussion and live hypnosis demonstrations with student volunteers, Cerbone will offer a firsthand look at the power of suggestion and what hypnosis can reveal about consciousness and the subconscious mind.
+
 ## Rick Strassman
 date: 2027-04-08
 time: 8:00 PM ET
