@@ -13,8 +13,15 @@
   function firstSentence(text) {
     const plain = md.plain(text);
     // A sentence ends at . ! or ? followed by a capitalized word, so "U.S. government" stays whole.
-    const m = /^(.+?[.!?])\s+(?=[A-Z])/.exec(plain);
-    return m ? m[1] : plain;
+    // A period after an initial or a title ("Paul H. Smith", "U.S. Army", "Dr. Smith") does not end it.
+    const stop = /[.!?]\s+(?=[A-Z])/g;
+    const abbrev = /(?:\b[A-Z]|\b(?:Dr|Mr|Mrs|Ms|Prof|Gen|Col|Lt|Sgt|Rev|St|Jr|Sr|vs))$/;
+    let m;
+    while ((m = stop.exec(plain))) {
+      if (plain[m.index] === '.' && abbrev.test(plain.slice(0, m.index))) continue;
+      return plain.slice(0, m.index + 1);
+    }
+    return plain;
   }
 
   /* ---------- Next talk and upcoming list ---------- */
@@ -55,7 +62,8 @@
             '<a class="sched-name" href="speakers.html#' + t.slug + '">' + esc(t.name) + '</a>' +
             '<p class="sched-bio">' + esc(t.talk || firstSentence(t.bio)) + '</p>' +
           '</div>' +
-          '<p class="sched-time mono">' + esc(t.time || '') + '<span class="format-tag is-' + t.format + '">' + esc(t.formatLabel) + '</span></p>' +
+          '<p class="sched-time mono">' + esc(t.time || '') + '<span class="format-tag is-' + t.format + '">' + esc(t.formatLabel) + '</span>' +
+            (t.extra ? '<span class="format-tag is-extra">' + esc(t.extra) + '</span>' : '') + '</p>' +
           '<div class="sched-cta">' + registerButton(t, 'btn-ghost btn-sm') + '</div>' +
         '</li>'
       ).join('');

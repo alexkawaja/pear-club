@@ -214,6 +214,8 @@
       s.formatLabel = s.format === 'in-person' ? 'In person' : 'Hybrid';
       s.formatDetail = s.format === 'in-person' ? 'In person at Princeton' : 'Princeton classroom + Zoom';
       s.talk = f.talk || '';
+      // Optional short note shown as a small tag next to the format, e.g. "Live demonstration".
+      s.extra = f.extra || '';
       s.affiliation = f.affiliation || '';
       s.theme = f.theme || '';
       s.register = f.register || f.registration || '';

@@ -1436,6 +1436,8 @@ button.chip { background: transparent; cursor: pointer; font-weight: 400; }
 .sched-time { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 /* Hybrid and in-person get equal weight: each has its own accent color. */
 .format-tag.is-hybrid { border-color: var(--aurora); color: var(--aurora); }
+/* Optional extra note (e.g. Live demonstration): quieter than the format tag. */
+.format-tag.is-extra { border-style: dashed; }
 
 /* Anomalous Encounters */
 .encounters { list-style: none; padding: 0; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 72px); }

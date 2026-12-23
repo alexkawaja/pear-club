@@ -40,7 +40,8 @@
         '</time>' +
         '<div class="talk-main">' +
           '<p class="talk-tags">' + (i === 0 ? '<span class="eyebrow">Next talk</span>' : '') +
-            '<span class="format-tag is-' + s.format + '">' + esc(s.formatLabel) + '</span></p>' +
+            '<span class="format-tag is-' + s.format + '">' + esc(s.formatLabel) + '</span>' +
+            (s.extra ? '<span class="format-tag is-extra">' + esc(s.extra) + '</span>' : '') + '</p>' +
           '<div class="talk-who">' + avatar(s) +
             '<div><h3 class="talk-name">' + esc(s.name) + (s.example ? ' ' + exampleTag : '') + '</h3>' +
             (s.affiliation ? '<p class="talk-aff">' + esc(s.affiliation) + '</p>' : '') + '</div>' +

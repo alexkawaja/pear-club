@@ -19,6 +19,7 @@
                   In person   (in person only, no Zoom)
     location:     Room and building, once you know it
     talk:         Title of the talk, once you know it
+    extra:        A short note shown as a small tag next to the format, e.g. Live demonstration
     affiliation:  One short credential line
     register:     Only if you want to use an outside sign-up form instead of the built-in one
     recording:    YouTube link, added after the talk
@@ -108,10 +109,21 @@ Drawing on decades of scientific research, Amazonian fieldwork, and personal exp
 date: 2027-02-18
 time: 8:00 PM ET
 format: In person
+extra: Live demonstration
 
 John Cerbone is an internationally recognized hypnotist, author, and instructor who has hypnotized over 375,000 people throughout his more than 35-year career. Known as “The Trance-Master,” he developed the Speed Trance method, a technique designed to induce hypnotic states within seconds. He has authored several books on hypnosis and trained professional hypnotists around the world.
 
 Drawing on decades of experience, Cerbone explores the extraordinary capabilities of the human mind, how easily our perception of reality can be altered, and how much control we have over our thoughts, beliefs, and behaviors. Through a combination of discussion and live hypnosis demonstrations with student volunteers, Cerbone will offer a firsthand look at the power of suggestion and what hypnosis can reveal about consciousness and the subconscious mind.
+
+## Paul H. Smith
+date: 2027-03-25
+time: 8:00 PM ET
+format: In person
+extra: Live demonstration
+
+Paul H. Smith is a retired U.S. Army Major, author, and former psychic spy for the United States government. From 1983 to 1990, Smith served in the formerly classified Stargate program, which investigated the use of psychic abilities to gather intelligence beyond the reach of conventional methods. During his time in the program, he conducted over 1,000 training and operational remote viewing sessions, trained under remote viewing pioneers Ingo Swann and Hal Puthoff, and became the principal author of the military's controlled remote viewing training manual. He holds a Ph.D. in philosophy from the University of Texas at Austin and is a founding member and former president of the International Remote Viewing Association.
+
+Smith will discuss the history of remote viewing, share results from the government's psychic espionage program, and explore the possibility that the human mind can access information beyond the five senses. In addition to learning about remote viewing, students will have the opportunity to try it themselves. Smith will guide attendees through a live experiment in which they attempt to perceive and sketch a concealed target before its identity is revealed, offering a firsthand opportunity to explore the potential capabilities of their own minds.
 
 ## Rick Strassman
 date: 2027-04-08
